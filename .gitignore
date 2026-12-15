@@ -1,0 +1,19 @@
+# Dependências e saídas de compilação
+node_modules/
+.angular/
+coverage/
+dist/
+*.class
+out/
+target/
+*.log
+
+# Configuração local
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
